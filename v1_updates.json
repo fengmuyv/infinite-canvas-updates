@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "product": "infinite-canvas-desktop",
-  "version": "0.21.4",
+  "version": "0.21.5",
   "shellApi": 1,
-  "minShellVersion": "0.1.66",
-  "releaseNotes": "视频工作台各版本的提示词、素材引用和生成结果独立保存；画布视频悬停按空格可平移。桌面壳 0.1.66 含白膜视频节点预检与受管素材落盘。",
+  "minShellVersion": "0.1.67",
+  "releaseNotes": "修复视频工作台连带引用到画布的原始提示词、图片缩略图和音频身份；修复提示词放大框模型列表滚轮；白膜生成立即连出独立结果节点，保留进度、原位重试并显示内存不足的真实原因。需要桌面壳0.1.67。224项隔离功能验收通过，原项目与真实渠道待验；密集总览及小地图滚轮积压仍未解决，本次更新不表示整体性能通过。",
   "package": {
-    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.4/canvas-resources-0.21.4.zip",
-    "size": 7256092,
-    "sha256": "2baba0900067cb4be840ead7f5fb92bd03ef5fb0f89013a6fefbd09b9e4e5705"
+    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.5/canvas-resources-0.21.5.zip",
+    "size": 7256821,
+    "sha256": "6a25511f97af943753659be88e3c654224b259fcb456eb6e71e83352ac29986a"
   },
   "files": {
-    "assets/agent-log-json-view-v1ICyZ3a.js": {
+    "assets/agent-log-json-view-1G5IX_Op.js": {
       "size": 1688,
-      "sha256": "142c95887593642debd769436b4c5de1177cede9edde038d11c76ae386a0b9b3"
+      "sha256": "41bb1a18cea7c11170abb8bc853308a9731d0401f9fc50d2700d1c462a24717f"
     },
-    "assets/highlighted-body-OFNGDK62-CxQ-bFTQ.js": {
+    "assets/highlighted-body-OFNGDK62-D_LUE8eq.js": {
       "size": 439,
-      "sha256": "851c926145b87d66b6fb9ec92450261d0a5624c51fa6017a3228ff8c6bf05167"
+      "sha256": "0edf4597164ffdb443c199c35f603197afc6b0fdd0695bfdb7adfd9939c46604"
     },
     "assets/image-annotation-export.worker-NiOL40Ka.js": {
       "size": 385,
@@ -39,9 +39,9 @@
       "size": 125223,
       "sha256": "775cc9cfad8ff3b06cc3fe1b101498c8987ce1a702d2a825ee3e1df6a495c99a"
     },
-    "assets/index-Y9-vdTrT.js": {
-      "size": 4212641,
-      "sha256": "6f8f97e3278b70f8a0f8065e5a9f4ff3aea3ed0690511e6ffde0393505b1f242"
+    "assets/index-DvYvNSJj.js": {
+      "size": 4213936,
+      "sha256": "50b0f22a9a2bf465d2f5ca898b1257e656425d24223ffb8dc0fcbe26b918b973"
     },
     "assets/jpegtran-B595i3lE.wasm": {
       "size": 172049,
@@ -55,13 +55,13 @@
       "size": 15488888,
       "sha256": "9d4d47d8cce4317c8dd2c05a57d896d71d99af454ac5d2ab51b43058cee417ae"
     },
-    "assets/project-page-BVpL58Yj.js": {
-      "size": 34382,
-      "sha256": "f5153d8e171cfde5af922e95442b4fd6088f245beb6d377eaf17332bbc11b9f9"
-    },
     "assets/project-page-C9AQpMQx.css": {
       "size": 11330,
       "sha256": "354ad2ef350633dd2aa1e2470b0f56d0ad34364eccb28bd22e07a34a4d5404f5"
+    },
+    "assets/project-page-DwPBJnie.js": {
+      "size": 34382,
+      "sha256": "75f9e55004c93c3e2faa0e070aabb15d396c7092c47f686f74af4f870f26ac75"
     },
     "assets/project-persistence.worker-qO7OFZYd.js": {
       "size": 29995,
@@ -81,7 +81,7 @@
     },
     "canvas-release.json": {
       "size": 87,
-      "sha256": "b2033264ad1061d8a3cdcbf6d6305b321f34c6f7f2d87808c482060a5deeda78"
+      "sha256": "c77b4333d93d79332b2584486be81b0b626dfba7a867934801f5232223535d50"
     },
     "config.js": {
       "size": 288,
@@ -117,7 +117,7 @@
     },
     "index.html": {
       "size": 1087,
-      "sha256": "b75f9c93d79f1cb7eae54ba24013c256f4a9119433aa5ac0ecfc7ca62c4b9a41"
+      "sha256": "7eafe3783e7cba65ba3c026315302b5339e7bfb81cea654e99cd4fcd6efb9e77"
     },
     "logo.svg": {
       "size": 233,
@@ -128,14 +128,14 @@
       "sha256": "ffe6eb16b3d1cc60bd18119598608fb65458028beb3125ae1db84b9c84c0a099"
     },
     "plugins/white-mocap.js": {
-      "size": 3490,
-      "sha256": "6218deafe321835557bc09d5a42e0e1c14b8e87cb76e9216305ba34eb36dfb06"
+      "size": 4496,
+      "sha256": "263be6a07510389f51f412d84d9d6a25a2c96fd9da192a8f8a8d983a9d4719f3"
     }
   },
   "installer": {
-    "version": "0.1.66",
-    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.4/InfiniteCanvas-Setup-0.1.66.exe",
-    "size": 147567414,
-    "sha256": "d25d23c2815452a3fedd1472b4c65c8043cb8a45ff9e7e8ddb391d1e64547608"
+    "version": "0.1.67",
+    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.5/InfiniteCanvas-Setup-0.1.67.exe",
+    "size": 147651993,
+    "sha256": "60c38dd7d1c06c2bd4a1d19e7a5a6e5b342d054381d3aa6819c9501843fa98eb"
   }
 }
