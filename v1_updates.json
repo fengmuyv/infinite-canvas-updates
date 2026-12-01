@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "product": "infinite-canvas-desktop",
-  "version": "0.21.5",
+  "version": "0.21.6",
   "shellApi": 1,
   "minShellVersion": "0.1.67",
-  "releaseNotes": "修复视频工作台连带引用到画布的原始提示词、图片缩略图和音频身份；修复提示词放大框模型列表滚轮；白膜生成立即连出独立结果节点，保留进度、原位重试并显示内存不足的真实原因。需要桌面壳0.1.67。224项隔离功能验收通过，原项目与真实渠道待验；密集总览及小地图滚轮积压仍未解决，本次更新不表示整体性能通过。",
+  "releaseNotes": "提示词正文中的受管图片引用复用共享缩略图缓存与小尺寸预览层，关闭重开不再直接将高分辨率原图放入正文；缩略图不可用时保留素材编号，点击仍可看原图。连续输入、中文合成、身份更换、重开与生成原件读取已隔离验证。仅更新前端资源，沿用桌面壳0.1.67；原窗口卡顿体感和整体密集画布性能仍待现场确认。",
   "package": {
-    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.5/canvas-resources-0.21.5.zip",
-    "size": 7256821,
-    "sha256": "6a25511f97af943753659be88e3c654224b259fcb456eb6e71e83352ac29986a"
+    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.6/canvas-resources-0.21.6.zip",
+    "size": 7257724,
+    "sha256": "f3ecb03658749237dd00faca48578423c6212d8dacdcacf6f31c3a4ee8affab7"
   },
   "files": {
-    "assets/agent-log-json-view-1G5IX_Op.js": {
+    "assets/agent-log-json-view-DwQuRa2P.js": {
       "size": 1688,
-      "sha256": "41bb1a18cea7c11170abb8bc853308a9731d0401f9fc50d2700d1c462a24717f"
+      "sha256": "2e1f73c5470ef2169e5b5e315993461f965606d76d9539e453e030c4f33e48e5"
     },
-    "assets/highlighted-body-OFNGDK62-D_LUE8eq.js": {
+    "assets/highlighted-body-OFNGDK62-DmJRLN68.js": {
       "size": 439,
-      "sha256": "0edf4597164ffdb443c199c35f603197afc6b0fdd0695bfdb7adfd9939c46604"
+      "sha256": "913f4152a878384f430de9ebb7bd0cbddb7d63ded240d9781922f754e1ccfe43"
     },
     "assets/image-annotation-export.worker-NiOL40Ka.js": {
       "size": 385,
@@ -31,17 +31,17 @@
       "size": 1355,
       "sha256": "a31d80d93472ba24f3f3a66c198418f2bf5f58dc327b92fe28d94542fc28954b"
     },
+    "assets/index-CV7Q_095.css": {
+      "size": 129404,
+      "sha256": "5de5eb14d4ce05244f4c9fc0b87171174008e1a64c52984440da42f4f37e959f"
+    },
     "assets/index-D5lxxzam.js": {
       "size": 9691,
       "sha256": "491df9b2fb1b341cbf69ab03009db059552f178b9a5599f5bba7479e07ae0819"
     },
-    "assets/index-DIefuTeJ.css": {
-      "size": 125223,
-      "sha256": "775cc9cfad8ff3b06cc3fe1b101498c8987ce1a702d2a825ee3e1df6a495c99a"
-    },
-    "assets/index-DvYvNSJj.js": {
-      "size": 4213936,
-      "sha256": "50b0f22a9a2bf465d2f5ca898b1257e656425d24223ffb8dc0fcbe26b918b973"
+    "assets/index-jutc2m2v.js": {
+      "size": 4214594,
+      "sha256": "767f7df44b84b460fb76261cc4e481bcf8b2618e07f3da194dcabba0ef69736d"
     },
     "assets/jpegtran-B595i3lE.wasm": {
       "size": 172049,
@@ -59,9 +59,9 @@
       "size": 11330,
       "sha256": "354ad2ef350633dd2aa1e2470b0f56d0ad34364eccb28bd22e07a34a4d5404f5"
     },
-    "assets/project-page-DwPBJnie.js": {
+    "assets/project-page-zw0ZH5wl.js": {
       "size": 34382,
-      "sha256": "75f9e55004c93c3e2faa0e070aabb15d396c7092c47f686f74af4f870f26ac75"
+      "sha256": "e3877b521767a3f93e583e8c85f743733ed619e45470444c0e6bb327d2a009c9"
     },
     "assets/project-persistence.worker-qO7OFZYd.js": {
       "size": 29995,
@@ -81,7 +81,7 @@
     },
     "canvas-release.json": {
       "size": 87,
-      "sha256": "c77b4333d93d79332b2584486be81b0b626dfba7a867934801f5232223535d50"
+      "sha256": "b34b26578b8e2f70c06d6d94fd4c2bf56436b1c895dec10cd939e7d9793fe520"
     },
     "config.js": {
       "size": 288,
@@ -117,7 +117,7 @@
     },
     "index.html": {
       "size": 1087,
-      "sha256": "7eafe3783e7cba65ba3c026315302b5339e7bfb81cea654e99cd4fcd6efb9e77"
+      "sha256": "02925f1a5e132cb194b0f559bd66eeb7966d80b493a12f55fee842e0d02dab23"
     },
     "logo.svg": {
       "size": 233,
@@ -128,8 +128,8 @@
       "sha256": "ffe6eb16b3d1cc60bd18119598608fb65458028beb3125ae1db84b9c84c0a099"
     },
     "plugins/white-mocap.js": {
-      "size": 4496,
-      "sha256": "263be6a07510389f51f412d84d9d6a25a2c96fd9da192a8f8a8d983a9d4719f3"
+      "size": 4559,
+      "sha256": "f76f4f73a8ba236678f9eb9d174664c645b7db0bb56b33a181aa9287d3aa965b"
     }
   },
   "installer": {
