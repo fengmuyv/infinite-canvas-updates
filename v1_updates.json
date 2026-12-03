@@ -1,23 +1,27 @@
 {
   "schemaVersion": 1,
   "product": "infinite-canvas-desktop",
-  "version": "0.21.8",
+  "version": "0.21.9",
   "shellApi": 1,
   "minShellVersion": "0.1.68",
-  "releaseNotes": "设置页采用五类导航和横向标签，支持窄屏分组切换；文本模型、推理强度及所属渠道集中设置，默认参数不再重复显示文本模型，配置备份保留未提交的渠道草稿。沿用桌面壳0.1.68和原有安装包，仅更新资源；不包含白膜V3候选、短剧专用Codex接口及输出语言开关。",
+  "releaseNotes": "新增短剧工作台：进入项目后，从顶部切换画布、视频工作台和短剧工作台。支持Word/TXT、多剧本与原集号、模板推理与审阅、自定义秒数拆任务、人物/场景/物品分类提取、多版本资产、@引用、批量生图视频及已保存结果加入画布。文本API与输出语言在设置→文本推理配置，图视频沿用现有渠道。62项本机协议回归通过，真实模型质量和成片效果需用各自账号验证。沿用桌面壳0.1.68与原NSIS安装包，仅更新资源。",
   "package": {
-    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.8/canvas-resources-0.21.8.zip",
-    "size": 7260413,
-    "sha256": "1bb172f9b3e7bf4ca67c8ec0e1b76b2c464a664c2a91dabb55e6515f3a37c100"
+    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.9/canvas-resources-0.21.9.zip",
+    "size": 7315857,
+    "sha256": "01cbfb874ec149b076b1ef7f90d19de6445fb8df312a0380d8d060947a9b74d3"
   },
   "files": {
-    "assets/agent-log-json-view-dKe7h9bK.js": {
+    "assets/agent-log-json-view-CUq3rxAZ.js": {
       "size": 1688,
-      "sha256": "29867779f5545370dac4bfae45b187415e5568aba25de180e80562dbd1d71c70"
+      "sha256": "f10c1308c9dd1d1fb04ac99b76f1e2ad8dac6f69c61a2508b8aa49a2a1ce447b"
     },
-    "assets/highlighted-body-OFNGDK62-TtHsmz1o.js": {
+    "assets/clock-3-CXesNolV.js": {
+      "size": 165,
+      "sha256": "5acce3edf5e419fe5610dfb717b07e90bc002253b0e9eb6e95660a8f931ef594"
+    },
+    "assets/highlighted-body-OFNGDK62-DHBdHD8T.js": {
       "size": 439,
-      "sha256": "445f0ae5f9300c6c0b84c4fdbef9e8a480a1584ddc726f845ec60050300851bd"
+      "sha256": "56eb9aa0ba7800ce77ec68255c24799dee0fdef5a5719e84cca78f1f1148a3c9"
     },
     "assets/image-annotation-export.worker-NiOL40Ka.js": {
       "size": 385,
@@ -31,9 +35,13 @@
       "size": 1355,
       "sha256": "a31d80d93472ba24f3f3a66c198418f2bf5f58dc327b92fe28d94542fc28954b"
     },
-    "assets/index-B3RAMwx3.js": {
-      "size": 4224928,
-      "sha256": "1ca41b694f96bc991765c3d9cf2536b93f965ba88833d2475598576af5482317"
+    "assets/index-BHz86mOV.js": {
+      "size": 134503,
+      "sha256": "26a8f6f6f5d885c8aa4ec2403600828a2e3a168b17d3d4ed07922c2dcc047da3"
+    },
+    "assets/index-CvlmL1OH.css": {
+      "size": 61814,
+      "sha256": "7838f9059fbd501bb4334d3f92b46edece64318812d656eb13f39b5b83c28791"
     },
     "assets/index-D5lxxzam.js": {
       "size": 9691,
@@ -42,6 +50,10 @@
     "assets/index-DjDnEgOo.css": {
       "size": 127578,
       "sha256": "925df82a0f810e422742d7754637afc8b3bfd8fa36824f4e8e36299f23d223d6"
+    },
+    "assets/index-sDdY1yLz.js": {
+      "size": 4227690,
+      "sha256": "17bc67539976ef5c69c753e8e5761b9bfd674ea0b4b2585d183a3d3a1b748323"
     },
     "assets/jpegtran-B595i3lE.wasm": {
       "size": 172049,
@@ -55,13 +67,13 @@
       "size": 15488888,
       "sha256": "9d4d47d8cce4317c8dd2c05a57d896d71d99af454ac5d2ab51b43058cee417ae"
     },
+    "assets/project-page-BzVgj_Ns.js": {
+      "size": 34307,
+      "sha256": "4e57c0e8c96dc01f81b5b80cc2e25f31f66a105db667fe2f223ffbbab4e0d5a4"
+    },
     "assets/project-page-C9AQpMQx.css": {
       "size": 11330,
       "sha256": "354ad2ef350633dd2aa1e2470b0f56d0ad34364eccb28bd22e07a34a4d5404f5"
-    },
-    "assets/project-page-DxRmsJV9.js": {
-      "size": 34382,
-      "sha256": "11616f187334e19b4bca9e3dc350efcb4b4babf1e0db6890e1715dee4e6321a0"
     },
     "assets/project-persistence.worker-qO7OFZYd.js": {
       "size": 29995,
@@ -81,7 +93,7 @@
     },
     "canvas-release.json": {
       "size": 87,
-      "sha256": "2f4614bedaebcb12dcd3fe576eb362a8694ee241ca187edf7bb3acf25c2c1279"
+      "sha256": "5f663e17fd58de864660368ab108a087643c0cf868f1e430d43fec99fbcf31c3"
     },
     "config.js": {
       "size": 288,
@@ -117,7 +129,7 @@
     },
     "index.html": {
       "size": 1087,
-      "sha256": "4add622a223578d9975c5600b74af6a65816a981df74d513912ad538174cd3d5"
+      "sha256": "ab5b22bdb6965430c3b063bb2ae945e758e6cd37bde7af3d317cb16401d2c655"
     },
     "logo.svg": {
       "size": 233,
