@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "product": "infinite-canvas-desktop",
-  "version": "0.21.11",
+  "version": "0.21.12",
   "shellApi": 1,
   "minShellVersion": "0.1.69",
-  "releaseNotes": "短剧分镜支持SC01起连续编号、每镜①—⑫完整格式；支持单集、自选集数与全部推理，只补空白保留已有稿，审阅采用后写入。修复渠道模型目录与启用名单互相覆盖，按实时文档同步视频规格及协议。联合隔离回归与真实界面保存重开通过；未调用付费模型，创作质量待实测。沿用桌面壳0.1.69。",
+  "releaseNotes": "短剧推理固定顶部入口与剧本原文入口；窗口显示当前剧本和阶段，范围直接选择单集、自选集数或全部。返回拆剧本设置保留已有结果与人工修改；剧本菜单可确认删除，电脑里的Word/TXT原文件保留。修复分镜详情被遮挡导致无法点击返回。39项模块与回调、3项样式规则检查通过；真实界面点击及实际项目保存重开仍待验。沿用桌面壳0.1.69。",
   "package": {
-    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.11/canvas-resources-0.21.11.zip",
-    "size": 7331410,
-    "sha256": "48b9191ff2f67cab8ddbc16f6a820cf0fb7c341d648ea52c37ae44716df83d33"
+    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.12/canvas-resources-0.21.12.zip",
+    "size": 7332268,
+    "sha256": "52259bae086ac00feba7b6df2427cb54b31d5503985089a562aa4cdaaebb4930"
   },
   "files": {
-    "assets/agent-log-json-view-B4hKmhhc.js": {
+    "assets/agent-log-json-view-B_o2OlhI.js": {
       "size": 1688,
-      "sha256": "0f6a6348a9bba4d7079557f75bf24f1836f9410c28ecde89ee870ce119265965"
+      "sha256": "0ac899e02f1f0c6b7c9ed1a2735536c04a652dc350430df89ad7f09ecb00d70f"
     },
-    "assets/clock-3-C_zoFsYT.js": {
+    "assets/clock-3-CMXerk55.js": {
       "size": 165,
-      "sha256": "277dfcf788356082ac2e7f3970743d24cf1a4d66fb68e6868b28a1d36bdda911"
+      "sha256": "c3767e4f8441e64eced433aab3726cdd1c38b0416a648acb25fb5496c4fe020e"
     },
-    "assets/highlighted-body-OFNGDK62-6rhwSqtX.js": {
+    "assets/highlighted-body-OFNGDK62-x-blB-zc.js": {
       "size": 439,
-      "sha256": "a2853814de94792aee17458f3807e5615e52882acc69e233d3d3b49aefe29d75"
+      "sha256": "95ebcac53f06da33f0bf3bea8bd556b0745e1c804141761df005d56c6c480560"
     },
     "assets/image-annotation-export.worker-NiOL40Ka.js": {
       "size": 385,
@@ -35,25 +35,25 @@
       "size": 1355,
       "sha256": "a31d80d93472ba24f3f3a66c198418f2bf5f58dc327b92fe28d94542fc28954b"
     },
-    "assets/index-BegmXkZN.js": {
-      "size": 4255447,
-      "sha256": "4eed04d6fc7665dd7500840d8021e4ef73826e7963f13c92fc3d071bd3d401b0"
-    },
-    "assets/index-BGiWdSgc.css": {
-      "size": 62502,
-      "sha256": "427c405481507de673a64632a4f8c9678fb6c3fd7d42b3a0826407c993c92312"
-    },
-    "assets/index-C5Jd1WYS.js": {
-      "size": 140973,
-      "sha256": "fbb34e87388cd5777de518b36f0e7190ba95feeeffb0519b8c9b61f4de7aee2a"
-    },
     "assets/index-D5lxxzam.js": {
       "size": 9691,
       "sha256": "491df9b2fb1b341cbf69ab03009db059552f178b9a5599f5bba7479e07ae0819"
     },
+    "assets/index-DeoRPJkB.css": {
+      "size": 63276,
+      "sha256": "2bd90af3362e1b437590c2b5fa4ab0a5686472adfe9050fccc86dca4678ad59a"
+    },
+    "assets/index-DewX8Mr_.js": {
+      "size": 4255340,
+      "sha256": "f0155612aeb8b9ddb8756e2bae4f0b8d3564989da3ef1c7ed909a8147c615463"
+    },
     "assets/index-fGc33v7A.css": {
       "size": 127620,
       "sha256": "f82e87ce3636de23350f78c646b6f6a8caa9aac107508f8ac74569c912457ee4"
+    },
+    "assets/index-GBmnbt48.js": {
+      "size": 143507,
+      "sha256": "0402f77aad4b44fedf8d3f454e7d03abb7155b07c3d291abc9b73f4e6075311a"
     },
     "assets/jpegtran-B595i3lE.wasm": {
       "size": 172049,
@@ -71,9 +71,9 @@
       "size": 11330,
       "sha256": "354ad2ef350633dd2aa1e2470b0f56d0ad34364eccb28bd22e07a34a4d5404f5"
     },
-    "assets/project-page-D6ddmbf6.js": {
+    "assets/project-page-DPWEVIP1.js": {
       "size": 34307,
-      "sha256": "b021bd333dfe42950d65135aa38dd11828a9dc38ab1a638aaa91260407deb704"
+      "sha256": "1d65a802eacb5ae9dd40bde92782073e7162d00f9f3b18291a7bb4fecff0a50a"
     },
     "assets/project-persistence.worker-qO7OFZYd.js": {
       "size": 29995,
@@ -93,7 +93,7 @@
     },
     "canvas-release.json": {
       "size": 88,
-      "sha256": "d1766707f9b0b61fab44388124a682e104ad15e0872d7d370d9aa814323e99c6"
+      "sha256": "2ace52defdcbf4d5e4f745bef79adb4a06fd3948d338f2351bb37f95f562b52e"
     },
     "config.js": {
       "size": 288,
@@ -129,7 +129,7 @@
     },
     "index.html": {
       "size": 1087,
-      "sha256": "ca1025dee598904bf19147631dcc91322c197fe77dde8b34a687d15d391f4b1d"
+      "sha256": "3a734088187df32bfc0feb142146a802b3f9c6cffbc9ac4aecadbe7db437ad7c"
     },
     "logo.svg": {
       "size": 233,
