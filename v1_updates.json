@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "product": "infinite-canvas-desktop",
-  "version": "0.21.29",
+  "version": "0.21.30",
   "shellApi": 1,
   "minShellVersion": "0.1.73",
-  "releaseNotes": "云备份网络中断后自动检查连接并续传原任务；保留首次网络错误和原提交身份，支持停止自动恢复及关闭重开。包含桌面壳0.1.73和资源0.21.29。",
+  "releaseNotes": "按账号自动同步视频型号、时长和清晰度，新型号默认关闭。图片、视频与自定义文本自动匹配协议；未知协议在提交前停止。",
   "package": {
-    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.29/canvas-resources-0.21.29.zip",
-    "size": 7398234,
-    "sha256": "7d5e69d45fc46748e4d6ba62c1adaa9f5b14e81d196f46cb9cf7c2e2d8044137"
+    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.30/canvas-resources-0.21.30.zip",
+    "size": 7405604,
+    "sha256": "a63ed61a0abab705fbadeb3c4d288e01445d9a631389878a2261e05a47dfa90a"
   },
   "files": {
-    "assets/agent-log-json-view-B8ibNlSH.js": {
+    "assets/agent-log-json-view-C7JUwuqb.js": {
       "size": 1688,
-      "sha256": "35944923dff4439acb33b39b5766e567a5cdafd135474a3e14dca6e40d75aea5"
+      "sha256": "65a1e066aa11da4fa04a6ae06f0f86431a23347e174e3490c811c3702a08dcb5"
     },
-    "assets/clock-3-CCKI9Bt4.js": {
+    "assets/clock-3-CvYx6D8O.js": {
       "size": 165,
-      "sha256": "19137324656eade9118bdb95264131a7014fdaec21d3566926913a1b11c0f04a"
+      "sha256": "d3230aeff008218020d5216363cdfb1e89a34e7887d857e5bf8436239c8760a7"
     },
-    "assets/highlighted-body-OFNGDK62-BQfxkYZ7.js": {
+    "assets/highlighted-body-OFNGDK62-BYq2_Wpe.js": {
       "size": 439,
-      "sha256": "8675403461528b200ed57c4b88188994bc5589444fc66d100be8aaf1f1051115"
+      "sha256": "097c4516b913d825dfdb8ba940c860640f16e2f3d0c23a74fef9bf8f357b1b9e"
     },
     "assets/image-annotation-export.worker-NiOL40Ka.js": {
       "size": 385,
@@ -35,9 +35,13 @@
       "size": 1355,
       "sha256": "a31d80d93472ba24f3f3a66c198418f2bf5f58dc327b92fe28d94542fc28954b"
     },
-    "assets/index--KBASx5g.css": {
-      "size": 131871,
-      "sha256": "06369bac926579e2155d0d1cbd8cd57cea0f907792cae09019e81f09606b62d8"
+    "assets/index-6NVIfU9g.js": {
+      "size": 4335680,
+      "sha256": "698ffc61d6284ad9110d02e5206169c5947c2313c038daf99fed83d33a1c9000"
+    },
+    "assets/index-CDvST4K2.css": {
+      "size": 131818,
+      "sha256": "da44cacc0f677ab3cf5e249ba55988b40d3770f1648eaecb732a6034fb37459d"
     },
     "assets/index-D5lxxzam.js": {
       "size": 9691,
@@ -47,13 +51,9 @@
       "size": 84298,
       "sha256": "76bab172d3d2721a6b10e631fd3583c46e1d6843405513eb71cba5ecb54c0ebb"
     },
-    "assets/index-DHsx1fYN.js": {
-      "size": 4315075,
-      "sha256": "641f96debf873b3e1ca88bf82b9cd5b377f7d6c3ac4a64515fd74570fbbe176c"
-    },
-    "assets/index-fjGcweek.js": {
-      "size": 250340,
-      "sha256": "17b3dce85e69c063fcb34055703ef35a9f9cd7773e82fb15415b9fcd8f84cd4b"
+    "assets/index-DxehYyZi.js": {
+      "size": 250533,
+      "sha256": "196c69273f85ad888919fcf96a2952a1fb9be14d6a9ddf81bc361c2f7f06001c"
     },
     "assets/jpegtran-B595i3lE.wasm": {
       "size": 172049,
@@ -71,9 +71,9 @@
       "size": 11330,
       "sha256": "354ad2ef350633dd2aa1e2470b0f56d0ad34364eccb28bd22e07a34a4d5404f5"
     },
-    "assets/project-page-D9Eg_L1-.js": {
-      "size": 51940,
-      "sha256": "ec83773d99ee0161ea913d6a0d85e93919be75db4567b171aff73d6521ef3632"
+    "assets/project-page-CNHlg8JO.js": {
+      "size": 52062,
+      "sha256": "1a4a926840e4f484e1dec2533d029fa756b08a1834c31c0d4d9777ffdc1aa4e2"
     },
     "assets/project-persistence.worker-qO7OFZYd.js": {
       "size": 29995,
@@ -93,7 +93,7 @@
     },
     "canvas-release.json": {
       "size": 88,
-      "sha256": "2e5c23eb52bc7533f4c506f6a6f830b852d1517173c23717f265a04df67fe531"
+      "sha256": "a44557db58239335baa702340f7613d6ce7e8da2a1cbbe9f377d50272036dab3"
     },
     "config.js": {
       "size": 288,
@@ -129,7 +129,7 @@
     },
     "index.html": {
       "size": 1087,
-      "sha256": "afd9864fa66e34ea15b7f58171870854c286aaa1dde8737e026582865a01f3e7"
+      "sha256": "3e942d0ae4d61d5876c241194c8236342a39dfd1f0de88baa41d64b2fd5724f3"
     },
     "logo.svg": {
       "size": 233,
