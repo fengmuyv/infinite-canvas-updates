@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "product": "infinite-canvas-desktop",
-  "version": "0.21.36",
+  "version": "0.21.37",
   "shellApi": 1,
   "minShellVersion": "0.1.77",
-  "releaseNotes": "修复自定义 Agent 长对话重复传输画布快照的问题，保留原对话和操作记录。网关异常时显示请求信息，避免误判为权限不足。沿用桌面版 0.1.77。",
+  "releaseNotes": "修复 Agent 主页准备时切页遗留占用，统一模式切换与停止状态。修复算力视频普通参考与首尾帧字段冲突，提前核对型号图数，提交异常正确显示本地失败。",
   "package": {
-    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.36/canvas-resources-0.21.36.zip",
-    "size": 7454983,
-    "sha256": "78736f81c7c140a494034752f27fa901e0d234734dfaa99f2217e4f7aba26fee"
+    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.37/canvas-resources-0.21.37.zip",
+    "size": 7455295,
+    "sha256": "0497e7ef7f77b1936262e1a6714dbdd0b015e1be0c5bdcc35dfddb0b9fb86d50"
   },
   "files": {
-    "assets/agent-log-json-view-CDcChxXB.js": {
+    "assets/agent-log-json-view-CUGvJZ5J.js": {
       "size": 1688,
-      "sha256": "977ae6df1d55c20e754a46fc0a88c919c8e906b9e7a96cc3dc0a567a3c49396c"
+      "sha256": "5e3e62163a4b5116f37430fda52d503f659cb4200f1c6bd5a48c57ad0bc45464"
     },
-    "assets/clock-3-BLo83PIW.js": {
+    "assets/clock-3-D3InEvOv.js": {
       "size": 165,
-      "sha256": "71adb5a450b35f877bc541da6d467e68d2565e52ae0bbc8607dfb2576fefbd0d"
+      "sha256": "299fea78426d0bbd939b99cd3727424b234cdd4db6cf08cd779de4ea13550b40"
     },
-    "assets/highlighted-body-OFNGDK62-BCmCe_ys.js": {
+    "assets/highlighted-body-OFNGDK62-BsE5jTMJ.js": {
       "size": 439,
-      "sha256": "4e26ac886a76a0d513f4618a48a06300b7870d72afc7c9a79224ae21288d9110"
+      "sha256": "89487100bcc087e71238e06a92f75c510d128b666ca6e745fddc9a40d84b4ae6"
     },
     "assets/image-annotation-export.worker-NiOL40Ka.js": {
       "size": 385,
@@ -35,13 +35,17 @@
       "size": 1355,
       "sha256": "a31d80d93472ba24f3f3a66c198418f2bf5f58dc327b92fe28d94542fc28954b"
     },
-    "assets/index-Cs5ARQgb.js": {
-      "size": 250650,
-      "sha256": "55821b6f2904c75fff7168fedad087c484bc8f20b0e2409a80c1d557eab1c15c"
+    "assets/index-AHMoziwS.js": {
+      "size": 4496627,
+      "sha256": "eb1994f64a9d9ed29b9698b96b54000236d4927084b856e9a89b25cb48654611"
     },
     "assets/index-D5lxxzam.js": {
       "size": 9691,
       "sha256": "491df9b2fb1b341cbf69ab03009db059552f178b9a5599f5bba7479e07ae0819"
+    },
+    "assets/index-DAieLAgq.js": {
+      "size": 250650,
+      "sha256": "7a621053bffe8898dba36191e519054401445e61b2fc700b5028ba8bc3394080"
     },
     "assets/index-Daivo5o0.css": {
       "size": 127765,
@@ -50,10 +54,6 @@
     "assets/index-DdQ_advN.css": {
       "size": 84298,
       "sha256": "76bab172d3d2721a6b10e631fd3583c46e1d6843405513eb71cba5ecb54c0ebb"
-    },
-    "assets/index-DVMEj2Rt.js": {
-      "size": 4496087,
-      "sha256": "47626f6ccb4a90b421547ee4fe50a273ec0728939367a8c4ebcf2d6219ddce5b"
     },
     "assets/jpegtran-B595i3lE.wasm": {
       "size": 172049,
@@ -71,9 +71,9 @@
       "size": 11545,
       "sha256": "1e34166d8d163452827c49f612adc4f0a3e8689b8ffd51d0b5299a2787713e60"
     },
-    "assets/project-page-_OVAOMUM.js": {
+    "assets/project-page-D38b1gZQ.js": {
       "size": 58786,
-      "sha256": "6fdd5aabd5b259bcb6481b4d4b248675f2e62d6004611c66fb73fdc75b2f9508"
+      "sha256": "466af788fc53b0d1da011f75a9f55254456017324ab121c4a920c3be36d978cd"
     },
     "assets/project-persistence.worker-qO7OFZYd.js": {
       "size": 29995,
@@ -93,7 +93,7 @@
     },
     "canvas-release.json": {
       "size": 88,
-      "sha256": "73c3919d134ea6abd5b5fb1e1b5bf9441fce729eee0f891e7e233160b722c36e"
+      "sha256": "115645f4253689cc5849d8425367bc365fb18fa13bc8ffcb5992d5f4e007bd02"
     },
     "config.js": {
       "size": 288,
@@ -129,7 +129,7 @@
     },
     "index.html": {
       "size": 1087,
-      "sha256": "fb48591fd4709251665bd3127e6cf313af6979d0b66889b7111e45ad9058e5be"
+      "sha256": "2ce7dc50fdb305ab2e5dba54ddeb2a407572a42240eeba64ba022834461de6e2"
     },
     "logo.svg": {
       "size": 233,
