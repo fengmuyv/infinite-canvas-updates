@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "product": "infinite-canvas-desktop",
-  "version": "0.21.37",
+  "version": "0.21.38",
   "shellApi": 1,
   "minShellVersion": "0.1.77",
-  "releaseNotes": "修复 Agent 主页准备时切页遗留占用，统一模式切换与停止状态。修复算力视频普通参考与首尾帧字段冲突，提前核对型号图数，提交异常正确显示本地失败。",
+  "releaseNotes": "Agent 连续完成的工具调用默认合并折叠，点击可查看原记录；运行中、失败、待确认及最终回答保持可见。包含0.21.37的Agent状态与视频参考修复，沿用桌面0.1.77。",
   "package": {
-    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.37/canvas-resources-0.21.37.zip",
-    "size": 7455295,
-    "sha256": "0497e7ef7f77b1936262e1a6714dbdd0b015e1be0c5bdcc35dfddb0b9fb86d50"
+    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.38/canvas-resources-0.21.38.zip",
+    "size": 7455613,
+    "sha256": "23f757354166b51ff46fe22044dedb24913613bcdc9a6e9a023b1303da152dd8"
   },
   "files": {
-    "assets/agent-log-json-view-CUGvJZ5J.js": {
+    "assets/agent-log-json-view-Cw5SZNwU.js": {
       "size": 1688,
-      "sha256": "5e3e62163a4b5116f37430fda52d503f659cb4200f1c6bd5a48c57ad0bc45464"
+      "sha256": "32d959b98651ef188e84ad1702e1e1d88271b0c7bceb42a5be261036c3900f3f"
     },
-    "assets/clock-3-D3InEvOv.js": {
+    "assets/clock-3-BxisZRTy.js": {
       "size": 165,
-      "sha256": "299fea78426d0bbd939b99cd3727424b234cdd4db6cf08cd779de4ea13550b40"
+      "sha256": "e680a3b2611b8c0035509804b2efc2285b739f6e3e343d3fcfd443fe7751e5b4"
     },
-    "assets/highlighted-body-OFNGDK62-BsE5jTMJ.js": {
+    "assets/highlighted-body-OFNGDK62-_GP011-o.js": {
       "size": 439,
-      "sha256": "89487100bcc087e71238e06a92f75c510d128b666ca6e745fddc9a40d84b4ae6"
+      "sha256": "7cb3f8aab380eec46cf3b8c8bf167955221479b426d473c162e30bc393796e41"
     },
     "assets/image-annotation-export.worker-NiOL40Ka.js": {
       "size": 385,
@@ -35,17 +35,13 @@
       "size": 1355,
       "sha256": "a31d80d93472ba24f3f3a66c198418f2bf5f58dc327b92fe28d94542fc28954b"
     },
-    "assets/index-AHMoziwS.js": {
-      "size": 4496627,
-      "sha256": "eb1994f64a9d9ed29b9698b96b54000236d4927084b856e9a89b25cb48654611"
+    "assets/index-BMTrQ8-k.js": {
+      "size": 250650,
+      "sha256": "2b0f92a823b6c13c74f7104c3c45ff49ffe4af2359074675804dd687f1480582"
     },
     "assets/index-D5lxxzam.js": {
       "size": 9691,
       "sha256": "491df9b2fb1b341cbf69ab03009db059552f178b9a5599f5bba7479e07ae0819"
-    },
-    "assets/index-DAieLAgq.js": {
-      "size": 250650,
-      "sha256": "7a621053bffe8898dba36191e519054401445e61b2fc700b5028ba8bc3394080"
     },
     "assets/index-Daivo5o0.css": {
       "size": 127765,
@@ -54,6 +50,10 @@
     "assets/index-DdQ_advN.css": {
       "size": 84298,
       "sha256": "76bab172d3d2721a6b10e631fd3583c46e1d6843405513eb71cba5ecb54c0ebb"
+    },
+    "assets/index-Dx1SCOkD.js": {
+      "size": 4497791,
+      "sha256": "e3809a9a9c1051f154cb0864da058216f52c981e79f20b053ce89041459445c5"
     },
     "assets/jpegtran-B595i3lE.wasm": {
       "size": 172049,
@@ -71,9 +71,9 @@
       "size": 11545,
       "sha256": "1e34166d8d163452827c49f612adc4f0a3e8689b8ffd51d0b5299a2787713e60"
     },
-    "assets/project-page-D38b1gZQ.js": {
+    "assets/project-page-CyMqDLa4.js": {
       "size": 58786,
-      "sha256": "466af788fc53b0d1da011f75a9f55254456017324ab121c4a920c3be36d978cd"
+      "sha256": "fb59d2ebe20f4dd10548b1234b5329a2216aed0acbb74ad2b86cf88417741b85"
     },
     "assets/project-persistence.worker-qO7OFZYd.js": {
       "size": 29995,
@@ -93,7 +93,7 @@
     },
     "canvas-release.json": {
       "size": 88,
-      "sha256": "115645f4253689cc5849d8425367bc365fb18fa13bc8ffcb5992d5f4e007bd02"
+      "sha256": "9a805395943639b2ccc9b172007f1dd2d788e02cfc57beb301c6cbff192d19c1"
     },
     "config.js": {
       "size": 288,
@@ -129,7 +129,7 @@
     },
     "index.html": {
       "size": 1087,
-      "sha256": "2ce7dc50fdb305ab2e5dba54ddeb2a407572a42240eeba64ba022834461de6e2"
+      "sha256": "5fe57559694278918eb44995f1810101841fdbe02443b6d0a6dd0e314ad9f6e1"
     },
     "logo.svg": {
       "size": 233,
