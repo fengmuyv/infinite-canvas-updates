@@ -1,27 +1,31 @@
 {
   "schemaVersion": 1,
   "product": "infinite-canvas-desktop",
-  "version": "0.21.43",
+  "version": "0.21.44",
   "shellApi": 1,
-  "minShellVersion": "0.1.81",
-  "releaseNotes": "- [新增] 视频工作台分镜列表顶部增加总复选框，可全选或一次取消当前项目全部分镜的勾选，部分选中时显示半选。\n- [修复] 百度云同步遇到旧版连接失败或项目文件下载校验 404 时，核对身份后自动续传，保留原提交、首次原因和主动停止状态。\n- [新增] 侧栏 Agent 支持按稳定 ID 跨画布和工作台编辑、读取历史成片、截帧与批量生成，压缩或重开后可按原任务核对并续做。\n- [新增] 图片编辑整合裁剪与标注，支持旋转、翻转、调色、撤销、重做及另存 PNG 节点。\n- [调整] 厂商目录分列图片、视频、文本和音频的研发商、系列及渠道，按渠道声明同步，缺项标明默认值，新型号默认关闭。\n- [修复] 图床配置写入增加落盘校验与加密恢复副本，保存期间锁定表单并在恢复后提示核对。",
+  "minShellVersion": "0.1.82",
+  "releaseNotes": "- [修复] 项目 Agent 在画布尚未上报节点列表时也能准备图片配置，已有节点不会计入新增结果。\n- [修复] 模型沙箱支持 MJ 任务回调和移动云 H3 参考素材，旧渠道与原任务可继续取回，缺少受理标记时保持未确认，上传遇到渠道变化显示原始错误，首页显示素材库只读告警。\n- [新增] 画布增加 3D 导演台与离线参考图库，可调整机位、姿势、光位和关键帧，引用线稿、深度图及成片。\n- [新增] 图片编辑支持独立图层、文字、蒙版、局部调色、切图与压缩，保存或导出项目后仍可继续编辑。\n- [优化] 多项目 Agent 共享实时连接，保留各项目的会话、附件、工具与草稿。\n- [修复] 云备份遇到同名异内容素材时核验并另存，保留原任务、首次失败原因及最近一次重试详情。\n- [修复] 单个项目损坏时仍可打开其他项目。素材索引出现损坏条目时保留原索引并提示只读。\n- [修复] 覆盖安装后可接续旧试运行并识别内置新版，启动确认不再受画布正文影响，安装包支持中断续传，资源更新不再重复下载离线图库。\n- [调整] 模型脚本在独立沙箱内运行，网络请求限于当前渠道。桌面退出和切换目录时等待已入队项目保存并关闭后台服务。\n",
   "package": {
-    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.43/canvas-resources-0.21.43.zip",
-    "size": 7487989,
-    "sha256": "3b24d328955af5450b3974cab9a1d706a9ecd47d186298a229dd4a47f78b6712"
+    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.44/canvas-resources-0.21.44.zip",
+    "size": 7846014,
+    "sha256": "ed71fa3950d237bf01e1974c5468336c67ac18efe1ff254776103ebe089246ee"
   },
   "files": {
-    "assets/agent-log-json-view-D-FdBRJH.js": {
+    "assets/agent-log-json-view-BZGJffEr.js": {
       "size": 1688,
-      "sha256": "c811bcb109208c74d560408c75460f01abff5a99d3621091a73b3553c59ffcd4"
+      "sha256": "10cfc13295e30516518868a4e597e7ac5b7a0d7d51fe7b1c6c1f18229028d121"
     },
-    "assets/clock-3-CMXf0u74.js": {
+    "assets/clock-3-DHmCSncY.js": {
       "size": 165,
-      "sha256": "e0fc19f362c9c288215bfff44653c98c03843ca08a050f1128e6e3de8a030182"
+      "sha256": "5d05753ab453a543a82f4842af5eb277be064e019a9bddfb7882f28ac4094c91"
     },
-    "assets/highlighted-body-OFNGDK62-ku6YxZiT.js": {
+    "assets/director-stage-C9G5Pu2u.js": {
+      "size": 1036818,
+      "sha256": "8eb2e319c2aa2f13b98ae358a90c7f508988be87df23fbd8d5a3385f5c82999a"
+    },
+    "assets/highlighted-body-OFNGDK62-BKAEoSwf.js": {
       "size": 439,
-      "sha256": "c7df420c804c6cb63a4217f40a5e9d7c332b1191f7811dda8f498c9d60bc6578"
+      "sha256": "0ad914ec5b5f4752ba1e98d7ce96f832b2a04d11663c646394472778842b2ad2"
     },
     "assets/image-annotation-export.worker-NiOL40Ka.js": {
       "size": 385,
@@ -35,13 +39,13 @@
       "size": 1355,
       "sha256": "a31d80d93472ba24f3f3a66c198418f2bf5f58dc327b92fe28d94542fc28954b"
     },
-    "assets/index-CGhKdOZI.js": {
-      "size": 250648,
-      "sha256": "5e928f7488f180a411842f347317fd7a1329fdf0079b81490c73de1c8be5ddd4"
+    "assets/index-B-6KzE9_.css": {
+      "size": 135923,
+      "sha256": "54c687fc592a7a0780b3f14bff24f5fbc1c2b5588fab24df33c7b71cdef07e8a"
     },
-    "assets/index-CWTBgf11.css": {
-      "size": 128493,
-      "sha256": "bb5766ea667c3abf0010ec1c772ce31947dfada613dd949d7c652e928a793c07"
+    "assets/index-CF28Gr2W.js": {
+      "size": 250651,
+      "sha256": "f35d9738d548161b0335f0685d0e5f2bffaac898192d761d58b97d6b0870bf3f"
     },
     "assets/index-D5lxxzam.js": {
       "size": 9691,
@@ -51,9 +55,9 @@
       "size": 84298,
       "sha256": "76bab172d3d2721a6b10e631fd3583c46e1d6843405513eb71cba5ecb54c0ebb"
     },
-    "assets/index-yOoH-Cdq.js": {
-      "size": 4585960,
-      "sha256": "122414e1b8aa5d2d6771804f718d19309d08bdb301042bdf75a76a11b07e6de2"
+    "assets/index-QmOyTV8V.js": {
+      "size": 4714717,
+      "sha256": "8b3d36658996aedd0c32d1a3f7a2f1e7f7d8bf62f1d9b1435fb7a54b6b448a69"
     },
     "assets/jpegtran-B595i3lE.wasm": {
       "size": 172049,
@@ -71,9 +75,9 @@
       "size": 11852,
       "sha256": "666719bd41f31d3fec8861dc1bb3d634b6ef72eb7f3206bd167c74acab23d781"
     },
-    "assets/project-page-D_Y7s8dc.js": {
-      "size": 58494,
-      "sha256": "b3b1880685e0e2aeef640383fa19b0d90258790b1a3e40a41fd934bec48df976"
+    "assets/project-page-Dyn30SJQ.js": {
+      "size": 58498,
+      "sha256": "f73729531ca65c1724231a4cdc53447f544094edc34b0f3e273b9e46829b6dee"
     },
     "assets/project-persistence.worker-qO7OFZYd.js": {
       "size": 29995,
@@ -93,11 +97,11 @@
     },
     "canvas-release.json": {
       "size": 88,
-      "sha256": "0a11c9f132317237302d3a79c7ffb7cf41eef774e330befee1d2b33f3d85a809"
+      "sha256": "2238b1275cd1fb32f0cb5519b2de7309dee68e6b2e1e1b3b5175ab72f324b250"
     },
     "config.js": {
-      "size": 288,
-      "sha256": "33c15a252c60b6103ad20c773e1ec662c1aaa636277aa24698274a7d2a743038"
+      "size": 285,
+      "sha256": "ff6db06171946a0269d9f25eded95724a9399aff6ad48445368c1cd1fd01d77b"
     },
     "icons/claude.svg": {
       "size": 1696,
@@ -120,34 +124,34 @@
       "sha256": "9175fc90c22655160231976c849f25a03b888d7cc0e04c5f1b987b659bb07c95"
     },
     "icons/linuxdo.svg": {
-      "size": 1492,
-      "sha256": "dc7fe55ca4dc1062611111df4208da9d44655c36f85ad52727facd4bba2b4d60"
+      "size": 1483,
+      "sha256": "7864fbfc8a4b9c865fa2b543c408b4bf02e3b4d3dfe6ccc947c0810201e3e458"
     },
     "icons/openai.svg": {
       "size": 1687,
       "sha256": "a595df6b423920c67a7f8f73c063e4bfb72d415948097b6cac063a2366bb5186"
     },
     "index.html": {
-      "size": 1087,
-      "sha256": "66cf3eb974b4c732e14bad0a77a976ca7f37ca6d39b38297ffc8c358be065437"
+      "size": 1064,
+      "sha256": "7ac6ec492062e65eee9f6c67b242a87837dc61c9920907f60b3ce7360e5f49b1"
     },
     "logo.svg": {
-      "size": 233,
-      "sha256": "76e174b82af0dfac35c55ba086d4e9781aa1d2ade984b50ddb6489b408efd831"
+      "size": 229,
+      "sha256": "c085c0c94c0bbce27bb135d4643f236e12aaafe9c9943a6c3d61a110de82221f"
     },
     "plugins/index.json": {
       "size": 27,
       "sha256": "ffe6eb16b3d1cc60bd18119598608fb65458028beb3125ae1db84b9c84c0a099"
     },
     "plugins/white-mocap.js": {
-      "size": 1239,
-      "sha256": "ab62057173fd84fbea67051f798d617914ae7ce50bc1caf72b25ae3d0dc2c6bb"
+      "size": 1224,
+      "sha256": "8a6f54a0bbb91ab6a2d9d96fc0eb900c066c504a629fed4bd40250b8cbbaeaa7"
     }
   },
   "installer": {
-    "version": "0.1.81",
-    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.43/InfiniteCanvas-Setup-0.1.81.exe",
-    "size": 147880987,
-    "sha256": "98f2452b7c72c7c38b0e6c858a42fa9e71e5258526adef6aa217606488632592"
+    "version": "0.1.82",
+    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.44/InfiniteCanvas-Setup-0.1.82.exe",
+    "size": 314992701,
+    "sha256": "8580eb053e2189627e38022db12e28d07c0c429ad87e766056764373c7f2d289"
   }
 }
