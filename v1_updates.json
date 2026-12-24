@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "product": "infinite-canvas-desktop",
-  "version": "0.21.44",
+  "version": "0.21.45",
   "shellApi": 1,
   "minShellVersion": "0.1.82",
-  "releaseNotes": "- [优化] 图片编辑加入铅笔、硬边／柔边画笔和喷枪，4K／8K笔画使用轻量预览，并支持可见合成选区剪切挖空与撤销。\n0.21.44 全量更新\n\n本版包含参考图库、3D 导演台、分层图片编辑、项目 Agent 连续创作、视频工作台版本与素材引用、渠道目录同步、云备份恢复、短剧推理、白膜工具及画布视口性能修复。\n\n桌面壳版本 0.1.82，使用 NSIS 安装版，安装包可选择固定安装目录。\r\n",
+  "releaseNotes": "- [优化] 图片编辑加入铅笔、硬边／柔边画笔和喷枪，4K／8K笔画使用轻量预览，并支持可见合成选区剪切挖空与撤销。\n- [修复] 修复 Agent 弹窗快速回切时焦点句柄丢失导致的运行时错误。\n- [调整] v0.21.44 图片编辑补丁升为 v0.21.45，已安装 v0.21.44 的用户可通过桌面更新器获取。",
   "package": {
-    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.44/canvas-resources-0.21.44.zip",
-    "size": 174291539,
-    "sha256": "f748245732b8c91e5bd15c5ca18d70cbac1ffcf16499f9f30af35f640bb1c05d"
+    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.45/canvas-resources-0.21.45.zip",
+    "size": 174291545,
+    "sha256": "32d35c782d1dddb26c368a080277735dff1d067d8934f89a40e0d9ab240b4f07"
   },
   "files": {
-    "assets/agent-log-json-view-BJXFgQ-b.js": {
+    "assets/agent-log-json-view-CWLLtu06.js": {
       "size": 1688,
-      "sha256": "e16c11da021e9a1a80c4cd0124b52b6ce9dcd06373f3bb1be3b0dc4b02affe00"
+      "sha256": "c78d5c3fa09a9b49191db7554daa27ea96289948e518b7d5ba2b728e0bd9a22f"
     },
-    "assets/clock-3-DEl4DK4W.js": {
+    "assets/clock-3-BrylwVKx.js": {
       "size": 165,
-      "sha256": "21fe9b65abb113484fb69fee28892f0c647f73fa0acc77b68c61b71b6bbd6d60"
+      "sha256": "4c4d7e01a7dd139a3771df0a0fb89c3e48c27b2ae1576d42c67b4478a75f9a5e"
     },
-    "assets/director-stage-DFd95oTs.js": {
+    "assets/director-stage-CG6BrL66.js": {
       "size": 1036818,
-      "sha256": "3bb92815411b2e1429adb05d12e88eed157dd6623c992441b5f6a9850fc8ed85"
+      "sha256": "602f081e23eec1cbee2887dd4c9982fbb3769b79af14b7b51a232d672172f214"
     },
-    "assets/highlighted-body-OFNGDK62-C4isMEJo.js": {
+    "assets/highlighted-body-OFNGDK62-_UxsTjYq.js": {
       "size": 439,
-      "sha256": "60860a377a6c218e68abae402c3ccad43ed4283eed0b9721880fe6a4d02a29a7"
+      "sha256": "148f62f09138d3a5337b24c5bae75210868dd09ffc1b09b09e1f7f273a2242e5"
     },
     "assets/image-annotation-export.worker-NiOL40Ka.js": {
       "size": 385,
@@ -47,17 +47,17 @@
       "size": 62502,
       "sha256": "427c405481507de673a64632a4f8c9678fb6c3fd7d42b3a0826407c993c92312"
     },
-    "assets/index-CqrZfLdF.js": {
-      "size": 141069,
-      "sha256": "2cd285888357b22f2ea821853ade890aa693b2485d87b0cbabc70e8d73866d73"
-    },
-    "assets/index-CxjlUhPo.js": {
-      "size": 4540052,
-      "sha256": "ab6ae167546b47cfdaf05af22132df306d315c096c9962005dfffe90cdc83c61"
+    "assets/index-BPpFXBIH.js": {
+      "size": 4540099,
+      "sha256": "0ad9c0bdacec5357f86b825871202473e259f55353ec9c2dc57ae279849e5869"
     },
     "assets/index-D5lxxzam.js": {
       "size": 9691,
       "sha256": "491df9b2fb1b341cbf69ab03009db059552f178b9a5599f5bba7479e07ae0819"
+    },
+    "assets/index-_yr9rH-1.js": {
+      "size": 141069,
+      "sha256": "5f4966ad79aca2b58e2a19ab9271b4715cc97bf19f46cdc36644b8152d68331d"
     },
     "assets/jpegtran-B595i3lE.wasm": {
       "size": 172049,
@@ -75,9 +75,9 @@
       "size": 11330,
       "sha256": "354ad2ef350633dd2aa1e2470b0f56d0ad34364eccb28bd22e07a34a4d5404f5"
     },
-    "assets/project-page-SWRM4HJv.js": {
+    "assets/project-page-CGmKvmrp.js": {
       "size": 51257,
-      "sha256": "c129cc3e2b6550cd06f99aab1ed753794223baabe438ea598a248d6761ac7f0f"
+      "sha256": "044ae173726a35709e6eb4eebc0a17df41f03a361cec62b710f7856ca2b597b7"
     },
     "assets/project-persistence.worker-qO7OFZYd.js": {
       "size": 29995,
@@ -97,7 +97,7 @@
     },
     "canvas-release.json": {
       "size": 88,
-      "sha256": "2238b1275cd1fb32f0cb5519b2de7309dee68e6b2e1e1b3b5175ab72f324b250"
+      "sha256": "322af818cc4eb0487383a82928c26d3f462352097b98d4af1f9c05a5134455a5"
     },
     "config.js": {
       "size": 288,
@@ -537,7 +537,7 @@
     },
     "index.html": {
       "size": 1087,
-      "sha256": "5062d8048e63bf0027d4eee04455c77efc5019173040a679b4a22b3ed141fcee"
+      "sha256": "0f26510448980fa43c4fcafb383e43819c25b322fd09f8b157436d45425bdd41"
     },
     "logo.svg": {
       "size": 233,
