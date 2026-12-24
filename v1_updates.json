@@ -7,25 +7,25 @@
   "releaseNotes": "- [修复] 项目 Agent 在画布尚未上报节点列表时也能准备图片配置，已有节点不会计入新增结果。\n- [修复] 模型沙箱支持 MJ 任务回调和移动云 H3 参考素材，旧渠道与原任务可继续取回，缺少受理标记时保持未确认，上传遇到渠道变化显示原始错误，首页显示素材库只读告警。\n- [新增] 画布增加 3D 导演台与离线参考图库，可调整机位、姿势、光位和关键帧，引用线稿、深度图及成片。\n- [新增] 图片编辑支持独立图层、文字、蒙版、局部调色、切图与压缩，保存或导出项目后仍可继续编辑。\n- [优化] 多项目 Agent 共享实时连接，保留各项目的会话、附件、工具与草稿。\n- [修复] 云备份遇到同名异内容素材时核验并另存，保留原任务、首次失败原因及最近一次重试详情。\n- [修复] 单个项目损坏时仍可打开其他项目。素材索引出现损坏条目时保留原索引并提示只读。\n- [修复] 覆盖安装后可接续旧试运行并识别内置新版，启动确认不再受画布正文影响，安装包支持中断续传，资源更新不再重复下载离线图库。\n- [调整] 模型脚本在独立沙箱内运行，网络请求限于当前渠道。桌面退出和切换目录时等待已入队项目保存并关闭后台服务。\n",
   "package": {
     "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.44/canvas-resources-0.21.44.zip",
-    "size": 7846014,
-    "sha256": "ed71fa3950d237bf01e1974c5468336c67ac18efe1ff254776103ebe089246ee"
+    "size": 7552947,
+    "sha256": "73f8e261cf25aba7b0c46867ba96946c2d44d64339f7ac1946c3cde34c400516"
   },
   "files": {
-    "assets/agent-log-json-view-BZGJffEr.js": {
+    "assets/agent-log-json-view-B9-mgu2Q.js": {
       "size": 1688,
-      "sha256": "10cfc13295e30516518868a4e597e7ac5b7a0d7d51fe7b1c6c1f18229028d121"
+      "sha256": "84d9c57bb8ab7294d3bfb5b5c8d481acde11dbd1a23971c65003f9f61129cafd"
     },
-    "assets/clock-3-DHmCSncY.js": {
+    "assets/clock-3-BsPROyIE.js": {
       "size": 165,
-      "sha256": "5d05753ab453a543a82f4842af5eb277be064e019a9bddfb7882f28ac4094c91"
+      "sha256": "c54b336cdfdf2d4f220d62334b5bf699824bf9a2f63a4caf04539f63e297f4ec"
     },
-    "assets/director-stage-C9G5Pu2u.js": {
+    "assets/director-stage-CNWQOa42.js": {
       "size": 1036818,
-      "sha256": "8eb2e319c2aa2f13b98ae358a90c7f508988be87df23fbd8d5a3385f5c82999a"
+      "sha256": "eaafafbf13d34305022576fb45cde7d85b66cce3527eeaf2df0be40df6aed621"
     },
-    "assets/highlighted-body-OFNGDK62-BKAEoSwf.js": {
+    "assets/highlighted-body-OFNGDK62-BYMbdphp.js": {
       "size": 439,
-      "sha256": "0ad914ec5b5f4752ba1e98d7ce96f832b2a04d11663c646394472778842b2ad2"
+      "sha256": "f5390e0a72c05e56a6ff777cbc32797912700b1320327e284f81c877ca421f94"
     },
     "assets/image-annotation-export.worker-NiOL40Ka.js": {
       "size": 385,
@@ -43,9 +43,9 @@
       "size": 135923,
       "sha256": "54c687fc592a7a0780b3f14bff24f5fbc1c2b5588fab24df33c7b71cdef07e8a"
     },
-    "assets/index-CF28Gr2W.js": {
+    "assets/index-CCnZQUrV.js": {
       "size": 250651,
-      "sha256": "f35d9738d548161b0335f0685d0e5f2bffaac898192d761d58b97d6b0870bf3f"
+      "sha256": "e7c8c41447dd48bc9cc87fb15ec03a924cd0b67237de90184aff890a04ab7495"
     },
     "assets/index-D5lxxzam.js": {
       "size": 9691,
@@ -55,9 +55,9 @@
       "size": 84298,
       "sha256": "76bab172d3d2721a6b10e631fd3583c46e1d6843405513eb71cba5ecb54c0ebb"
     },
-    "assets/index-QmOyTV8V.js": {
-      "size": 4714717,
-      "sha256": "8b3d36658996aedd0c32d1a3f7a2f1e7f7d8bf62f1d9b1435fb7a54b6b448a69"
+    "assets/index-NqsZtiT0.js": {
+      "size": 4714764,
+      "sha256": "f2c98dfe441ef46c69fbf497545356c4f7951dc04a7f7598fcc8f7062d975629"
     },
     "assets/jpegtran-B595i3lE.wasm": {
       "size": 172049,
@@ -75,9 +75,9 @@
       "size": 11852,
       "sha256": "666719bd41f31d3fec8861dc1bb3d634b6ef72eb7f3206bd167c74acab23d781"
     },
-    "assets/project-page-Dyn30SJQ.js": {
+    "assets/project-page-oZFuC9KC.js": {
       "size": 58498,
-      "sha256": "f73729531ca65c1724231a4cdc53447f544094edc34b0f3e273b9e46829b6dee"
+      "sha256": "b7286dbc5732d69c63b2a6860281caad8909f60c9fba95e2472a5a937cec2afc"
     },
     "assets/project-persistence.worker-qO7OFZYd.js": {
       "size": 29995,
@@ -133,7 +133,7 @@
     },
     "index.html": {
       "size": 1064,
-      "sha256": "7ac6ec492062e65eee9f6c67b242a87837dc61c9920907f60b3ce7360e5f49b1"
+      "sha256": "4374253fdc8498b76a162a8063cb032ea920681ba4e28cfb607d27d5a5ac9617"
     },
     "logo.svg": {
       "size": 229,
