@@ -7,25 +7,25 @@
   "releaseNotes": "0.21.46：修复提示词引用、图片节点参考图污染、Agent 工具折叠和视频节点渠道配置定位。更新器接入 GitHub 主源、腾讯云 HTTPS 第一备用源和 Gitee 后续备用源。\n",
   "package": {
     "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.46/canvas-resources-0.21.46.zip",
-    "size": 7779006,
-    "sha256": "ab0080006ed44f83023d46e29b542455bb8580369b6d10987c5c0d509d93ea90"
+    "size": 7779020,
+    "sha256": "f74855228db8a70799fe007484d745538c193c2856eea80f554d00647ac7df40"
   },
   "files": {
-    "assets/agent-log-json-view-Dj6dDt1O.js": {
+    "assets/agent-log-json-view-Cy2rfGGG.js": {
       "size": 1688,
-      "sha256": "7c5d4f025a49106953112b1002c39a6843e9e6a735a6603ba4adf23bc66f1041"
+      "sha256": "4ca6a7eac0b907d75c53c7f32dbc4e096a7635431293481db54f824427cf8395"
     },
-    "assets/clock-3-CcSwOAcl.js": {
+    "assets/clock-3-zu8_dn1D.js": {
       "size": 165,
-      "sha256": "3719f53f3f2dc9f6d602ed40e386dc6df45c06ee49b48e2faa633744a595488b"
+      "sha256": "256e1575687411eba376ffa5650503b440cfb2ba643aab3f7f3c724b5d435ad9"
     },
-    "assets/director-stage-Dl_3_gN0.js": {
+    "assets/director-stage-7j-tB09s.js": {
       "size": 1036818,
-      "sha256": "b2bdc3994ae16cb5aad3210c662f0ecee81ed8e7f95a65ace97db5ab03bb1613"
+      "sha256": "2b2b6c793fd1e31eb4de1bdf4dc043214d5b42be65a0a69fa1dfca141dc644a8"
     },
-    "assets/highlighted-body-OFNGDK62-CTjCU47-.js": {
+    "assets/highlighted-body-OFNGDK62-1UehnWO1.js": {
       "size": 439,
-      "sha256": "f7fd1fa09f631666423dc5061019f9e140258910818853a62fdcfcdecec99e8a"
+      "sha256": "c95dbebc2ef94246876a4bd11edd1927fadb880feb591282ef68def9937cc9e1"
     },
     "assets/image-annotation-export.worker-NiOL40Ka.js": {
       "size": 385,
@@ -39,25 +39,25 @@
       "size": 1355,
       "sha256": "a31d80d93472ba24f3f3a66c198418f2bf5f58dc327b92fe28d94542fc28954b"
     },
-    "assets/index-Bcxgtwgo.js": {
-      "size": 177843,
-      "sha256": "d9b05b4aaf390df962e0a8829e3f0ea42d3639efdfca8b3dbcf143e4adc789ed"
-    },
     "assets/index-Bk38zXSS.css": {
       "size": 65980,
       "sha256": "793c09511cf61578b736620d02e82c9db8487d42463595da171adb460efaba37"
-    },
-    "assets/index-CGoSKZ08.js": {
-      "size": 4576108,
-      "sha256": "a273afa8e80ec41cd0cefd6ddc254523f4167e025d0e2bcc77b2fdfaa125ba49"
     },
     "assets/index-Ck3sfUZK.css": {
       "size": 132141,
       "sha256": "1c2246d57f5164df1af2aa3f4a0cf77ef3cff775b9b58bef94b4fa41f4208bc5"
     },
+    "assets/index-CRtujuum.js": {
+      "size": 177843,
+      "sha256": "57f9aabc1d096313b87299edb3aff0196757005e4411c68bef77da75576b0366"
+    },
     "assets/index-D5lxxzam.js": {
       "size": 9691,
       "sha256": "491df9b2fb1b341cbf69ab03009db059552f178b9a5599f5bba7479e07ae0819"
+    },
+    "assets/index-DURkwgFg.js": {
+      "size": 4576147,
+      "sha256": "65cb64404d4cf7de2ba09fd14bb524c4e2ea36cfad491fd5a3ceade633748ed1"
     },
     "assets/jpegtran-B595i3lE.wasm": {
       "size": 172049,
@@ -71,17 +71,17 @@
       "size": 15488888,
       "sha256": "9d4d47d8cce4317c8dd2c05a57d896d71d99af454ac5d2ab51b43058cee417ae"
     },
-    "assets/project-generation-billing-C92hP4zd.js": {
+    "assets/project-generation-billing-BWskv5bu.js": {
       "size": 7056,
-      "sha256": "e8030491269757d6e257c4085b287141c3f56e2d165ae5b4b6f6fd02faa3a3b1"
+      "sha256": "6f17f422996b135fa238c70c8952f2cf3af53367b1334c53e7be772b7f45086b"
     },
     "assets/project-page-B4F_byYC.css": {
       "size": 11852,
       "sha256": "666719bd41f31d3fec8861dc1bb3d634b6ef72eb7f3206bd167c74acab23d781"
     },
-    "assets/project-page-Bt0HKFli.js": {
+    "assets/project-page-C2wHTjBF.js": {
       "size": 51808,
-      "sha256": "dc33e991483c79eb688f84ec1abcf7a19b444dbbeff69b545ce6e652235073b8"
+      "sha256": "936cb4f414742303b45e25adb97a8175e23beef5878ce483748c4f1260ea5626"
     },
     "assets/project-persistence.worker-qO7OFZYd.js": {
       "size": 29995,
@@ -137,7 +137,7 @@
     },
     "index.html": {
       "size": 1087,
-      "sha256": "12f7e3166a2954152dce038b7dac3c51225d095ca72911081bcafc91addc45c5"
+      "sha256": "66ccaa80f5ac7ce5342a03369ad41e66259f5af54e5b802b6d721f1a5dd9418f"
     },
     "logo.svg": {
       "size": 233,
