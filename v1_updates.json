@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "product": "infinite-canvas-desktop",
-  "version": "0.21.47",
+  "version": "0.21.48",
   "shellApi": 1,
   "minShellVersion": "0.1.83",
-  "releaseNotes": "0.21.46：修复提示词引用、图片节点参考图污染、Agent 工具折叠和视频节点渠道配置定位。更新器接入 GitHub 主源、腾讯云 HTTPS 第一备用源和 Gitee 后续备用源。\n",
+  "releaseNotes": "- [新增] 图片编辑采用 Photoshop 式工具布局，增加自定义键鼠操作、画笔直线、钢笔抠图、快速选区与羽化、修复、透视、调整图层、剪贴蒙版及图层样式。\n- [优化] 大图调色改用视口预览，支持色阶、色彩平衡、平滑曲线、个人预设及原尺寸后台导出。\r\n- [修复] 保留旧版已保存的钢笔折线，更新后仍可正常渲染和导出。",
   "package": {
-    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.47/canvas-resources-0.21.47.zip",
-    "size": 7779792,
-    "sha256": "f7bb12159354eb3576230cf500fdcd015429e0e8046d2f24fa57148caee660e6"
+    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.48/canvas-resources-0.21.48.zip",
+    "size": 7835200,
+    "sha256": "7ed6b9cd1ff9f3ffeaee2e4e79e9ef2fd15b67d707f1b4c8ccc4de6feb527f6b"
   },
   "files": {
-    "assets/agent-log-json-view-CLCtbekl.js": {
+    "assets/agent-log-json-view-B9qzwFmz.js": {
       "size": 1688,
-      "sha256": "5da9a62423d93affcd0d9da64f3e4fd6526e5b1f31e6a89a5d51e532fcfe07d9"
+      "sha256": "75358d38752da8b6624c1878680b3809bced31e001baae63635dca67972fe8fd"
     },
-    "assets/clock-3-DXx2tZ3_.js": {
+    "assets/clock-3-xMmkXg8u.js": {
       "size": 165,
-      "sha256": "d67adaa23d65e670c6ed3481891eb892e37b7457314388926362467af4023427"
+      "sha256": "05300df6e8a449fb6d279f82fbca6c542b59efe6c1336abb8aa5b30f0d79de0e"
     },
-    "assets/director-stage-CZ3yLS92.js": {
+    "assets/director-stage-BV6m6hRa.js": {
       "size": 1036818,
-      "sha256": "0848175c41d254e52c5c3a9d951d6480f5fd67ecbd833d8695e2d591bf3f03df"
+      "sha256": "5febf6d5d72f940a7dfb25c61544aa5a1c3ab65d492f41b8b7c82013f0f38345"
     },
-    "assets/highlighted-body-OFNGDK62-BH_atSck.js": {
+    "assets/highlighted-body-OFNGDK62-KUZCy1-1.js": {
       "size": 439,
-      "sha256": "483af6a713905a047ec7b3d2b487d1b0a679016ad53d05e90f80fe0c25a06874"
+      "sha256": "e6feef3b8951e1ee8eb9d0a42e345878b629a0e0e518b3cf144ac10217e88b8c"
     },
     "assets/image-annotation-export.worker-NiOL40Ka.js": {
       "size": 385,
@@ -35,29 +35,37 @@
       "size": 336608,
       "sha256": "bccb165836a030baf76ccca781cbbf2c6b717b3f965bbfd115ffffb5eba47e20"
     },
+    "assets/image-document-export.worker-DeCSHPXk.js": {
+      "size": 22806,
+      "sha256": "717778ed31b068934f7c830165617b0410a8f87f25878a9712f80b7df365d6fe"
+    },
+    "assets/image-healing.worker-5-DR9Ban.js": {
+      "size": 25951,
+      "sha256": "c100c432943ca8d10a9e6bbbabac3e9c2b58fe7b653a783b637fd61f65b53e1b"
+    },
     "assets/image-preview.worker-DFJN2w_E.js": {
       "size": 1355,
       "sha256": "a31d80d93472ba24f3f3a66c198418f2bf5f58dc327b92fe28d94542fc28954b"
-    },
-    "assets/index-84nvxvux.js": {
-      "size": 177843,
-      "sha256": "e4e8db45f9b27fdec28ccba70dce9dd711e893a423690f1a358497eeca7271fb"
     },
     "assets/index-Bk38zXSS.css": {
       "size": 65980,
       "sha256": "793c09511cf61578b736620d02e82c9db8487d42463595da171adb460efaba37"
     },
-    "assets/index-Ck3sfUZK.css": {
-      "size": 132141,
-      "sha256": "1c2246d57f5164df1af2aa3f4a0cf77ef3cff775b9b58bef94b4fa41f4208bc5"
+    "assets/index-Cf-bUb-f.js": {
+      "size": 4664236,
+      "sha256": "0473d238c367a1d771b87b8f3389c77b95caa313f0a5f6ce7ccba9943e6f00bf"
     },
     "assets/index-D5lxxzam.js": {
       "size": 9691,
       "sha256": "491df9b2fb1b341cbf69ab03009db059552f178b9a5599f5bba7479e07ae0819"
     },
-    "assets/index-xd84_-o6.js": {
-      "size": 4578135,
-      "sha256": "e7fd4e87bb2f4c86a673d46d3a29247d11102f4b6b91014b4b0d91dae9cb99ef"
+    "assets/index-DVyKUHmc.css": {
+      "size": 155859,
+      "sha256": "2cd24009cd3262b6dfabe63b0950e2f16aee87cc3906517aa848d9b1705737ab"
+    },
+    "assets/index-OsXMCYfT.js": {
+      "size": 177843,
+      "sha256": "1a23568bc85f0f294420057ef3f2fd580d22998f128a1b89975a2a1fbedd1e96"
     },
     "assets/jpegtran-B595i3lE.wasm": {
       "size": 172049,
@@ -71,17 +79,17 @@
       "size": 15488888,
       "sha256": "9d4d47d8cce4317c8dd2c05a57d896d71d99af454ac5d2ab51b43058cee417ae"
     },
-    "assets/project-generation-billing-CDr7E9bf.js": {
+    "assets/project-generation-billing-Dj3FvVhn.js": {
       "size": 7056,
-      "sha256": "235091863b5c4b9cb2eaaca6e2eb79dcb6df24af9719f964c60229a9abf916b5"
+      "sha256": "ce9e4f12e7c76eac2f6125ee67844eeb436c2a4af7b4db861c0dd6f0926ff066"
     },
     "assets/project-page-B4F_byYC.css": {
       "size": 11852,
       "sha256": "666719bd41f31d3fec8861dc1bb3d634b6ef72eb7f3206bd167c74acab23d781"
     },
-    "assets/project-page-Ddt3mfIk.js": {
+    "assets/project-page-BMeysky7.js": {
       "size": 51808,
-      "sha256": "dee014551310ab965ffd570a4a362bc5a14db05b0d5721d46a352ed9c27e9a11"
+      "sha256": "ce40347b4a9a534992cc03c525382113a53122bded6b320f8f862fb21e02b60b"
     },
     "assets/project-persistence.worker-qO7OFZYd.js": {
       "size": 29995,
@@ -101,7 +109,7 @@
     },
     "canvas-release.json": {
       "size": 88,
-      "sha256": "b5baf6e5f32380e8b75f74aa0e65bcdb15946e481d4c3ffd77ac0d072c2c393a"
+      "sha256": "43c5dc07f4f58bc996c676b3f09a8aaede59b27df9b8f5d74db10195b00cc72f"
     },
     "config.js": {
       "size": 288,
@@ -137,7 +145,7 @@
     },
     "index.html": {
       "size": 1087,
-      "sha256": "9f3940300cd40b94d4265c895af94b1a203e51ccc906ed67039de590200425ad"
+      "sha256": "a35cf01d1cdb50803dcccc3d87ae57f66a1b62dc04e5eec30db0c5ead6780a03"
     },
     "logo.svg": {
       "size": 233,
