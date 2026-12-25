@@ -151,5 +151,12 @@
       "size": 1239,
       "sha256": "ab62057173fd84fbea67051f798d617914ae7ce50bc1caf72b25ae3d0dc2c6bb"
     }
+  },
+  "installer": {
+    "version": "0.1.83",
+    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.46/InfiniteCanvas-Setup-0.1.83.exe",
+    "size": 314937341,
+    "sha256": "d793fe4d22745a3513ca78c193b21d4037c3bd8f5d1400c9d97c5ec1c6ff310b",
+    "tencentMirror": true
   }
 }
