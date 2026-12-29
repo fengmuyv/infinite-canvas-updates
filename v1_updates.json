@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "product": "infinite-canvas-desktop",
-  "version": "0.21.52",
+  "version": "0.21.53",
   "shellApi": 1,
   "minShellVersion": "0.1.86",
-  "releaseNotes": "- 本机 Codex 与自定义 API 共用同项目工具，支持准备分镜、管理参考素材、编辑短剧和图片图层及修改项目设置。\n- 分镜和参考素材的总选框支持清空与全选，参考素材支持跨分类批量移除和撤销。\n- 本机 Codex 输入框显示模型及思考强度，按本机目录选择并为各项目记住。\n- 恢复本机 Codex 原线程的画布工具连接核验，报告首次失败，连接未恢复前拦截操作。\r\n",
+  "releaseNotes": "- [修复] 画布顶部配置恢复上次页签、渠道编辑位置和型号勾选草稿，已保存的算力 AI 型号选择在重启后继续生效。\n- [优化] 视频工作台优先准备可见参考素材的缩略图，减少批量导入大图时的重复读取，主动查看原件与正文引用预览仍可独立使用。\n- [新增] 视频工作台参考素材栏和窄屏抽屉支持从外部文件夹拖入图片与音频，沿用自主上传的分类、原件引用和项目保存。\n- [调整] 本机 Codex Agent 的模型和思考强度入口归入输入框底部单行工具栏，窄栏悬停查看当前值，按项目记住选择并用于下一条消息。\n",
   "package": {
-    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.52/canvas-resources-0.21.52.zip",
-    "size": 7891153,
-    "sha256": "40587a515961b835f3dc9c165d107d4d1e678094678958b51ae71aba01b4f493"
+    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.53/canvas-resources-0.21.53.zip",
+    "size": 7894640,
+    "sha256": "7c678f374dc0b85c0e6eefe28fa80b92a9c4dbf25ccc04a1755dfa550bd2f598"
   },
   "files": {
-    "assets/agent-log-json-view-DTt2g7zp.js": {
+    "assets/agent-log-json-view-MR-z3whn.js": {
       "size": 1688,
-      "sha256": "11b9d2b573879731cc5032ba73d5eeb51bddd2901ab712a7836e2f47669361c5"
+      "sha256": "cbb18ce9b86711931edeca41adbbb49913fef41aba59dbe2088cf2062659e998"
     },
-    "assets/clock-3-D0coNzS6.js": {
+    "assets/clock-3-SuAnQPoq.js": {
       "size": 165,
-      "sha256": "847de2b758c9ba7ec9a1434ec60284161fbf14beae70bb8c175817d9e6d51022"
+      "sha256": "62c9fa7ac1002c1f5413c26e30e14fb5956ae587bbe3b182aa9efbb2b57fa127"
     },
-    "assets/director-stage-AszKSkAR.js": {
+    "assets/director-stage-TaEp-wpK.js": {
       "size": 1036818,
-      "sha256": "2546096990ba49dd9f700444e93876f873149216be8a8d468bf761b63c1e867e"
+      "sha256": "743205ff8e2b0ea0779c37bd9fc52ab58e3ee6f964158e04b2a18b9368b953d3"
     },
-    "assets/highlighted-body-OFNGDK62-BD6-12is.js": {
+    "assets/highlighted-body-OFNGDK62-gyztbvMT.js": {
       "size": 439,
-      "sha256": "fdc581f5ac6d67f8ad8001c459c2e9a1533d7ba067b768c35188e538261bb6e3"
+      "sha256": "db28b7d65f1fd66c06d20b2a281076efa824e8430315c4322c5467c83908fc0b"
     },
     "assets/image-annotation-export.worker-NiOL40Ka.js": {
       "size": 385,
@@ -47,25 +47,25 @@
       "size": 1355,
       "sha256": "a31d80d93472ba24f3f3a66c198418f2bf5f58dc327b92fe28d94542fc28954b"
     },
-    "assets/index-B3qPVF2F.css": {
-      "size": 131645,
-      "sha256": "46ebfe47175fcb1a086e4fe8ab155b8221c57872aea57968b39ff87ba11ab38d"
-    },
     "assets/index-Bk38zXSS.css": {
       "size": 65980,
       "sha256": "793c09511cf61578b736620d02e82c9db8487d42463595da171adb460efaba37"
     },
-    "assets/index-D2GIFjge.js": {
-      "size": 4882132,
-      "sha256": "f139f5af6f7a0e6439fcf0877a1b908fa98d3b3361e7c83fc3689ccd0a4ce49c"
+    "assets/index-CwFCRGMS.css": {
+      "size": 131441,
+      "sha256": "1ebd9204cf2ca248b71b764d75eaf7df3223b793f84e3ece47e00393a6f8737d"
     },
     "assets/index-D5lxxzam.js": {
       "size": 9691,
       "sha256": "491df9b2fb1b341cbf69ab03009db059552f178b9a5599f5bba7479e07ae0819"
     },
-    "assets/index-DzXoVm9n.js": {
+    "assets/index-DCneUShQ.js": {
       "size": 140219,
-      "sha256": "367467a4ad1f23b361ee098c5657b950cdf4fe6105fb1aa5955a939fe5b4497f"
+      "sha256": "1dfeca57c81acdde30da71fd4c906d3b02cfb95bb9ca0113b93b4f4a1bff5c1a"
+    },
+    "assets/index-DHgJWU_d.js": {
+      "size": 4888297,
+      "sha256": "612fdc9e5d93422a9dcc80e52061d43a01c053905aedac5c7da3679827d7f742"
     },
     "assets/jpegtran-B595i3lE.wasm": {
       "size": 172049,
@@ -79,17 +79,17 @@
       "size": 15488888,
       "sha256": "9d4d47d8cce4317c8dd2c05a57d896d71d99af454ac5d2ab51b43058cee417ae"
     },
-    "assets/project-generation-billing-CvyS_QGu.js": {
+    "assets/project-generation-billing-DhDkk6WO.js": {
       "size": 7056,
-      "sha256": "10462cd1f88c14639cbd014ecaf34d252aaee5edc38048707859d001218dd468"
+      "sha256": "e8b4625bf4bfe380ea71b4f3290c683cdb9fc14c98fa7070cb2618048d0a4e97"
     },
-    "assets/project-page-aFq9qC-9.css": {
-      "size": 12341,
-      "sha256": "9acb5fae41b3a14d4c468b06b5f0e9f2d0becb5cbb4de66aa61501d6f511e9ee"
+    "assets/project-page-42WPe6-q.js": {
+      "size": 60986,
+      "sha256": "c07679dc22bae4a058a2285af24e1c3c1bd993ccbbf8fa3ee307a93e2cd5602f"
     },
-    "assets/project-page-CzWnNGI8.js": {
-      "size": 57405,
-      "sha256": "d0f267df6effc8825c8705b14455b49a81626f158b6700b456f827faec507028"
+    "assets/project-page-BkDgqygb.css": {
+      "size": 12559,
+      "sha256": "aa6164ae66811224512183e6ec300f6bbc9887e82ce86826153b53f6cffcb85c"
     },
     "assets/project-persistence.worker-qO7OFZYd.js": {
       "size": 29995,
@@ -109,7 +109,7 @@
     },
     "canvas-release.json": {
       "size": 88,
-      "sha256": "7eeaae3c79e34979257e058b7e9796b03f92ded38257343c315396e17d9e3301"
+      "sha256": "080ca11aa5ff1a8f0e7b04869aa2906cae55bcaa4580555e46352c6806707504"
     },
     "config.js": {
       "size": 288,
@@ -145,7 +145,7 @@
     },
     "index.html": {
       "size": 1087,
-      "sha256": "6e3b93c0aee1ad043e695751fa9df61f65a97f1c7286e39bc18a5e58c60103ad"
+      "sha256": "a18abde8d480d8ea94941aad757508e28a985e5fd60010746f7e5b0e6730681d"
     },
     "logo.svg": {
       "size": 233,
