@@ -164,6 +164,7 @@
     "version": "0.1.86",
     "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.52/InfiniteCanvas-Setup-0.1.86.exe",
     "size": 148178893,
-    "sha256": "faed9303460a17200020ac47c7c8f3283ac7d30f89657c06322ac3fabbdf0b46"
+    "sha256": "faed9303460a17200020ac47c7c8f3283ac7d30f89657c06322ac3fabbdf0b46",
+    "tencentMirror": true
   }
 }
