@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "product": "infinite-canvas-desktop",
-  "version": "0.21.55",
+  "version": "0.21.56",
   "shellApi": 1,
-  "minShellVersion": "0.1.87",
-  "releaseNotes": "- [调整] 桌面更新优先从腾讯云检查和下载，连接失败时改用 GitHub。\r\n- [修复] 在侧栏定位画布节点后可直接复制节点、粘贴外部内容，输入框和多选模式保留原快捷键。\r\n- [修复] 恢复项目渠道对账和视频工作台北京时间计时，补回桌面安装包中的参考图库与导演台离线资源。\r\n- [修复] 短剧批量生成默认只补当前集缺失结果，资产按分类设置生图，恢复原文审阅、分镜推理续跑与资产整理。\r\n- [修复] 恢复移动云 H3 原任务查询与参考素材、智绘报价、成片引用到画布及视频节点操作。\r\n- [修复] 隔离损坏项目对云备份的影响，恢复断线续传、桌面低内存保护、窗口恢复和白膜路径识别。\r\n- [修复] 恢复项目 Agent 草稿重试、连接检查、附件说明、对话保存和参数纠错。\r\n",
+  "minShellVersion": "0.1.88",
+  "releaseNotes": "- [调整] 腾讯云更新源切换到 HTTPS 8443，失败时保留 GitHub Releases API 下载兜底。\n- [修复] 更新器校验 GitHub 附件身份、大小和 SHA256，并支持安装包续传。\r\n",
   "package": {
-    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.55-r2/canvas-resources-0.21.55.zip",
-    "size": 7933087,
-    "sha256": "503e627803d3e0bb8ebfc4c0cc5f7c453bd830907e04adfc1046c4fff1aa912e"
+    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.56/canvas-resources-0.21.56.zip",
+    "size": 7933105,
+    "sha256": "28c4c361eb1f71e43ba854e07f8b8dbf4fc60e62cf3c022feb078184d19578e8"
   },
   "files": {
-    "assets/agent-log-json-view-cGsivmcY.js": {
+    "assets/agent-log-json-view-BltuuxSs.js": {
       "size": 1688,
-      "sha256": "da516918fa99fe7c06f6d01cddd1e3cf8dd26fe50cc4a0eef71a4fa0c844f921"
+      "sha256": "e84364bcc3a4a83cb645d9a4933ba5c01c53d7e61d9326b0bbae06143f13ace6"
     },
-    "assets/clock-3-Bj0NKYpa.js": {
+    "assets/clock-3-BV6ChBl8.js": {
       "size": 165,
-      "sha256": "c60b3a5b66f1ce5ea4f206880f7bef246c94fc6324b7346d4a82eb21f6cd82c0"
+      "sha256": "fc15bd0fb8819a4a58f57ce04babde6fd4374b97ec480c2b6c2c71640c5b6d18"
     },
-    "assets/director-stage-CAqfmMjY.js": {
+    "assets/director-stage-BpUEZ00S.js": {
       "size": 1036818,
-      "sha256": "f595b6c6df79e937d831a9d1e9a4abcdd5cd9b2e508d2e25648af69de84e3d5d"
+      "sha256": "f4a3eeac9bcdfca7d48b1e7e7c44754b81bfc0a67dadb0f7846915804492c8e4"
     },
-    "assets/highlighted-body-OFNGDK62-DLb5isdV.js": {
+    "assets/highlighted-body-OFNGDK62-B7HDTR8i.js": {
       "size": 439,
-      "sha256": "8968fec575593adb87b618e0c6fe42247e59ef434372285ccb35b31595289f7d"
+      "sha256": "565083f5334944a9c19b05cd91b310ac8b0e1cd5ae9e1864af1ce788855f1f8d"
     },
     "assets/image-annotation-export.worker-NiOL40Ka.js": {
       "size": 385,
@@ -47,13 +47,13 @@
       "size": 1355,
       "sha256": "a31d80d93472ba24f3f3a66c198418f2bf5f58dc327b92fe28d94542fc28954b"
     },
-    "assets/index-BSZIKmUd.js": {
-      "size": 4932611,
-      "sha256": "99a46aa3f4d568384f1e978d85cbc2ac4727a909d9aff1df5275162b500de2ce"
-    },
-    "assets/index-CdKnttPH.js": {
+    "assets/index-Bvt2jOm7.js": {
       "size": 210263,
-      "sha256": "3b2ef362f0408ef084b5f09bf6307b89a83304f185b993c5e1622e407282a679"
+      "sha256": "a873a1035d3893bd4262b7d90c7a26ccd07dc16285999713fcc6fd5edeacd725"
+    },
+    "assets/index-C9DDYCyF.js": {
+      "size": 4932494,
+      "sha256": "39bca4f240871b6c8b385966aaf81c5f04e4c7a3afe5a43c3377459fb0632120"
     },
     "assets/index-CIBwqLuO.css": {
       "size": 84298,
@@ -79,13 +79,13 @@
       "size": 15488888,
       "sha256": "9d4d47d8cce4317c8dd2c05a57d896d71d99af454ac5d2ab51b43058cee417ae"
     },
+    "assets/project-page-azfij4s7.js": {
+      "size": 62846,
+      "sha256": "38c7def83bbbaaf1d3a9109e8f54cb9ce591084fd9ab7a5e3dcd5d91999f5301"
+    },
     "assets/project-page-BkDgqygb.css": {
       "size": 12559,
       "sha256": "aa6164ae66811224512183e6ec300f6bbc9887e82ce86826153b53f6cffcb85c"
-    },
-    "assets/project-page-jH8WPfAq.js": {
-      "size": 62846,
-      "sha256": "f85ca2f67adf42e7b29177dc4014e0c4fb8194a4f92b3894993b792ec8a61cc6"
     },
     "assets/project-persistence.worker-qO7OFZYd.js": {
       "size": 29995,
@@ -105,7 +105,7 @@
     },
     "canvas-release.json": {
       "size": 88,
-      "sha256": "835b55a8f1d6624cb45d864751601a9191680f912938e407e150380f5efccb11"
+      "sha256": "ca481bddbf7eaed0e1dd2caa446328d1766e07bfb0c77ec419e61fa6e9e9f32b"
     },
     "config.js": {
       "size": 288,
@@ -141,7 +141,7 @@
     },
     "index.html": {
       "size": 1087,
-      "sha256": "bc5ecde66ca89267f98f1e7b101f9e7a88b28eab03993e9edb60dec9727cb879"
+      "sha256": "622eef26154e416e0273d053c4a85131eb02ffd3315c17a9e81ca0bdbf4dd9ca"
     },
     "logo.svg": {
       "size": 233,
@@ -157,10 +157,10 @@
     }
   },
   "installer": {
-    "version": "0.1.87",
-    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.55-r2/InfiniteCanvas-Setup-0.1.87.exe",
-    "size": 315048899,
-    "sha256": "fb35cbf6bf65c28b9db570398a34294e61447a2fb24d59124db9afd0bd44307c",
+    "version": "0.1.88",
+    "url": "https://github.com/fengmuyv/infinite-canvas-updates/releases/download/resources-v0.21.56/InfiniteCanvas-Setup-0.1.88.exe",
+    "size": 315049528,
+    "sha256": "5c08982275bd90b8d70ec5dfd7faf00d4b5e292a1dfa9976ddeeed4bc32ca999",
     "tencentMirror": true
   }
 }
